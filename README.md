@@ -1,4 +1,4 @@
-![Connecting the Dots With Data](banner.png)
+![Connecting the Dots With Data](Banner.png)
 
 # Uma Patel
 
